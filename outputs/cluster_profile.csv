@@ -1,0 +1,7 @@
+cluster,Segment_Name,Customer_Count,Percentage,Age,Annual Income (k$),Spending Score (1-100),Recommended_Action
+0,Balanced Mainstream Customers,45,22.5,56.33,54.27,49.07,"Maintain engagement through personalized promotions, cross-selling, and regular loyalty campaigns."
+1,Balanced Mainstream Customers - Group 2,39,19.5,26.79,57.1,48.13,Use targeted marketing based on the cluster's defining characteristics.
+2,High-Income Low-Spending Customers,33,16.5,41.94,88.94,16.97,"Use personalized recommendations, premium product education, and targeted incentives to increase spending."
+3,Premium High-Value Customers,39,19.5,32.69,86.54,82.13,"Focus on loyalty programs, premium products, personalized offers, and exclusive rewards."
+4,Budget High-Spending Customers,23,11.5,25.0,25.26,77.61,"Promote affordable bundles, relevant offers, and loyalty incentives while protecting their strong engagement."
+5,Low-Value Low-Spending Customers,21,10.5,45.52,26.29,19.38,"Use low-cost engagement campaigns, entry-level offers, and targeted discounts to improve activity."
